@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Pranjal 👋
 
-<!--
-**duttapranjal/duttapranjal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student
 
-Here are some ideas to get you started:
+📊 Aspiring Data Scientist
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+- Machine Learning
+- Statistics
+- SQL
+- Deep Learning
+
+🛠 Tech Stack:
+Python | SQL | Pandas | NumPy | Scikit-Learn | Power BI | Git
+
+📫 Connect With Me:
+LinkedIn: your-linkedin
+Email: your-email
+
+## Featured Projects
+
+### Resume Analyzer
+NLP project that compares resumes with job descriptions.
+
+### AQI Forecasting
+Predicts Delhi AQI using machine learning.
+
+### Fake Job Detector
+Detects fraudulent job postings using NLP.
